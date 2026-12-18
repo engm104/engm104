@@ -2,7 +2,7 @@
 <!-- Animated Header -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=Mahmoud%20Benhawi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Web%20Development&descSize=15&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=Mahmoud%20Benhawy&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Web%20Development&descSize=15&descAlignY=58"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+AI+%26+ML+Engineer;Web+Development+Enthusiast;Always+Learning+%7C+Always+Building" />
 
@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Mahmoud Benhawi**, a Computer Science and Artificial Intelligence student.
+Hello! I'm **Mahmoud Benhawy**, a Computer Science and Artificial Intelligence student.
 
 - 🎓 Studying Computer Science & Artificial Intelligence.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
